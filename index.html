@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bible Symbols Review</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Bible Symbols Review</h1>
+    <p class="subtitle">100 recurring symbols across Scripture &mdash; browse, search, and leave your notes</p>
+  </header>
+
+  <div class="toolbar">
+    <div class="toolbar-row">
+      <div class="search-wrap">
+        <input type="text" id="search-input" placeholder="Search symbols..." aria-label="Search symbols">
+        <button id="search-clear" class="search-clear" aria-label="Clear search">&times;</button>
+      </div>
+      <button id="export-btn" class="btn-export">Export Notes</button>
+    </div>
+
+    <div class="category-filters" id="category-filters">
+      <button class="cat-btn active" data-category="all">All</button>
+      <button class="cat-btn cat-animals" data-category="animals">Animals</button>
+      <button class="cat-btn cat-nature" data-category="nature">Nature</button>
+      <button class="cat-btn cat-objects" data-category="objects">Objects</button>
+      <button class="cat-btn cat-concepts" data-category="concepts">Concepts</button>
+      <button class="cat-btn cat-people_roles" data-category="people_roles">People &amp; Roles</button>
+      <button class="cat-btn cat-numbers" data-category="numbers">Numbers</button>
+      <button class="cat-btn cat-colors" data-category="colors">Colors</button>
+    </div>
+
+    <div class="status-bar" id="status-bar"></div>
+  </div>
+
+  <main id="symbol-list"></main>
+
+  <footer>
+    <p>Annotations are saved in your browser's local storage.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
